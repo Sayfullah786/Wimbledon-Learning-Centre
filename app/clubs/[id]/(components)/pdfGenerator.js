@@ -162,7 +162,7 @@ export const generateInvoicePDF = async ({
   doc.setFont("helvetica", "normal");
   doc.setTextColor(...grey);
   doc.text(
-    "Wimbledon Learning Centre  ·  contact@wimbledonlearningcentre.co.uk  ·  wimbledonlearningcentre.co.uk",
+    "OFSTED: 2730625 ·  hello@wimbledonlearningcentre.co.uk  ·  wimbledonlearningcentre.com",
     w / 2, 287,
     { align: "center" }
   );
