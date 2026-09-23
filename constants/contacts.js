@@ -1,6 +1,6 @@
 const contacts = {
     email: "hello@wimbledonlearningcentre.com",
-    phone: "02081172803",
+    phone: "07399239413",
 }
 
 export default contacts;
