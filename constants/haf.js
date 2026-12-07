@@ -15,7 +15,7 @@ export const hafLocations = [
   },
   {
     borough: "Wandsworth",
-    venue: "Aprire Centre",
+    venue: "Aspire Centre",
     icon: MapPin,
   },
   {
