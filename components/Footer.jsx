@@ -62,7 +62,7 @@ const Footer = () => {
         <div className="border-t py-2 sm:py-4 border-[#333]">
           <div className="maxWSec max-sm:pb-8 text-sm sm:text-base flex flex-wrap justify-between items-center max-sm:flex-col relative px-4">
             <div className="max-md:py-2 flex gap-1 sm:gap-4 items-center text-base">
-              © Wimbledon Learning Centre
+              © Digital Literacy Initiative CIC t/a Wimbledon Learning Centre
             </div>
 
             <div className="max-md:py-2 flex gap-2 sm:gap-4 items-center text-xl text-black">
